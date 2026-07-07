@@ -148,7 +148,9 @@ mod tests {
     fn test_randomized_equivalence() {
         let mut seed = 12345u64;
         let mut rng = || {
-            seed = seed.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407);
+            seed = seed
+                .wrapping_mul(6364136223846793005)
+                .wrapping_add(1442695040888963407);
             seed
         };
 
@@ -162,7 +164,11 @@ mod tests {
             }
             let res_cond = solve_conditional(&heaps);
             let res_branchless = solve_branchless(&heaps);
-            assert_eq!(res_cond, res_branchless, "Failed on random case: {:?}", heaps);
+            assert_eq!(
+                res_cond, res_branchless,
+                "Failed on random case: {:?}",
+                heaps
+            );
         }
     }
 }

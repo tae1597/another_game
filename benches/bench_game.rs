@@ -1,5 +1,5 @@
+use another_game::{solve_branchless, solve_conditional};
 use criterion::{black_box, criterion_group, criterion_main, Criterion};
-use another_game::{solve_conditional, solve_branchless};
 
 fn bench_scenarios(c: &mut Criterion) {
     let size = 100_000;

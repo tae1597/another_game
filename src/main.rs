@@ -1,4 +1,4 @@
-use std::io::{self, Read, Write, BufWriter};
+use std::io::{self, BufWriter, Read, Write};
 
 /// Parses the next integer from a raw byte slice, starting at the cursor index.
 /// Mutates `byte_cursor` to point to the character after the parsed number.
